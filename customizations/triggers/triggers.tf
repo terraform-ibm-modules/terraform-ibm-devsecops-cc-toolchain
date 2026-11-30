@@ -3,8 +3,8 @@
 # - timer/cron
 # - Git
 locals {
-  cron_schedule       = (try(var.trigger_data.cron_schedule, "") == "") ? "0 4 * * *" : var.trigger_data.cron_schedule
-  time_zone           = (try(var.trigger_data.time_zone, "") == "") ? "UTC" : var.trigger_data.time_zone
+  cron_schedule       = (try(var.trigger_data.cron, "") == "") ? "0 4 * * *" : var.trigger_data.cron
+  time_zone           = (try(var.trigger_data.timezone, "") == "") ? "UTC" : var.trigger_data.timezone
   trigger_type        = (try(var.trigger_data.type, "") == "") ? "manual" : var.trigger_data.type
   pipeline_id         = (try(var.trigger_data.pipeline_id, "") == "") ? "" : var.trigger_data.pipeline_id
   trigger_name        = (try(var.trigger_data.name, "") == "") ? "" : var.trigger_data.name

@@ -122,8 +122,8 @@ module "app_repo" {
 #     worker_id           =
 #     properties          =
 #     event_listener      =
-#     time_zone           =
-#     cron_schedule       =
+#     timezone            =
+#     cron                =
 #     trigger_enable      =
 #     max_concurrent_runs =
 #     pipeline_id         =
